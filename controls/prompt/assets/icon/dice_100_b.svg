@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="96"
+   height="96"
+   viewBox="0 0 25.399999 25.399999"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="canvas_sheet.svg"
+   inkscape:export-filename="Lyout_Sheet.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#d1d1d1"
+     bordercolor="#000000"
+     borderopacity="0.01960784"
+     inkscape:showpageshadow="false"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showborder="false"
+     borderlayer="false"
+     inkscape:antialias-rendering="false"
+     inkscape:clip-to-page="false"
+     showguides="true"
+     inkscape:lockguides="false"
+     inkscape:zoom="0.70710678"
+     inkscape:cx="12942.175"
+     inkscape:cy="3821.205"
+     inkscape:window-width="1920"
+     inkscape:window-height="1007"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:export-bgcolor="#23232300">
+    <sodipodi:guide
+       position="-429.59963,111.31043"
+       orientation="0,-1"
+       id="guide2"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-933.36623,-170.2062"
+       orientation="1,0"
+       id="guide3"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-429.59963,111.31046"
+       orientation="1,0"
+       id="guide5"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-853.80213,159.79538"
+       orientation="1,0"
+       id="guide39"
+       inkscape:locked="false" />
+    <inkscape:grid
+       id="grid181"
+       units="px"
+       originx="-3553.4929"
+       originy="-918.81567"
+       spacingx="0.26458332"
+       spacingy="0.26458332"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+    <sodipodi:guide
+       position="-998.89903,887.83651"
+       orientation="0,-1"
+       id="guide210"
+       inkscape:locked="false" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="25.4"
+       height="25.4"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="bg"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-3553.4929,-918.81567)">
+    <rect
+       style="fill:#916f6f;fill-opacity:0;stroke-width:0.132292"
+       id="rect795"
+       width="25.399998"
+       height="25.4"
+       x="3553.4927"
+       y="918.81567"
+       ry="1.8906406"
+       rx="1.8906406" />
+    <path
+       id="path787"
+       style="fill:#808080;fill-opacity:1;stroke-width:0.132293"
+       d="m 3566.2226,920.13859 c -0.4043,0 -0.7957,0.12383 -1.1179,0.29861 l -10.2891,5.58263 4e-4,11.02821 10.2887,5.58216 c 0.6444,0.34913 1.5932,0.35102 2.2365,0 l 10.2286,-5.58216 v -11.02821 l -10.2286,-5.58263 c -0.3215,-0.1756 -0.7145,-0.29861 -1.1186,-0.29861 z m -0.7091,6.24649 c 0.5762,0 1.0456,0.12423 1.4077,0.37267 0.3623,0.24845 0.6299,0.59627 0.8028,1.04348 0.173,0.43891 0.2593,0.95268 0.2593,1.54068 v 4.33545 c 0,0.5797 -0.091,1.09301 -0.2717,1.5402 -0.1729,0.44721 -0.4406,0.79926 -0.8028,1.05597 -0.3622,0.24846 -0.8273,0.37268 -1.3953,0.37268 -0.5681,0 -1.0369,-0.12844 -1.4072,-0.38517 -0.3623,-0.25673 -0.6342,-0.60877 -0.8153,-1.05597 -0.1729,-0.4472 -0.2592,-0.95628 -0.2592,-1.52771 v -4.33545 c 0,-0.588 0.086,-1.10177 0.2592,-1.54068 0.1729,-0.44721 0.4405,-0.79503 0.8028,-1.04348 0.3702,-0.24844 0.8434,-0.37267 1.4197,-0.37267 z m 6.5802,0 c 0.5763,0 1.0455,0.12423 1.4078,0.37267 0.3621,0.24845 0.6294,0.59627 0.8023,1.04348 0.1728,0.43891 0.2597,0.95268 0.2597,1.54068 v 4.33545 c 0,0.5797 -0.091,1.09301 -0.2718,1.5402 -0.1728,0.44721 -0.4405,0.79926 -0.8027,1.05597 -0.3622,0.24846 -0.8273,0.37268 -1.3953,0.37268 -0.568,0 -1.0374,-0.12844 -1.4079,-0.38517 -0.3621,-0.25673 -0.6337,-0.60877 -0.8146,-1.05597 -0.1729,-0.4472 -0.2593,-0.95628 -0.2593,-1.52771 v -4.33545 c 0,-0.588 0.086,-1.10177 0.2593,-1.54068 0.1727,-0.44721 0.4404,-0.79503 0.8026,-1.04348 0.3704,-0.24844 0.8436,-0.37267 1.4199,-0.37267 z m -12.2091,0.0871 h 1 v 10.06204 h -1.3212 v -8.32278 c -0.01,0.008 -0.1027,0.0332 -0.2838,0.0745 -0.1728,0.0414 -0.3708,0.0827 -0.593,0.12407 -0.2222,0.0414 -0.4196,0.0789 -0.5925,0.11203 -0.1728,0.0332 -0.2635,0.0495 -0.2717,0.0495 v -1.00598 c 0.1399,-0.0332 0.3003,-0.079 0.4815,-0.13702 0.1893,-0.058 0.3785,-0.12829 0.5678,-0.21111 0.1977,-0.0828 0.3831,-0.18641 0.5561,-0.31063 0.1811,-0.12423 0.3334,-0.26908 0.4568,-0.4347 z m 5.6289,0.99393 c -0.321,0 -0.5636,0.0867 -0.7282,0.26062 -0.1646,0.17392 -0.2758,0.40595 -0.3334,0.69581 -0.057,0.28156 -0.087,0.58393 -0.087,0.90691 v 4.35999 c 0,0.30642 0.029,0.60455 0.087,0.89441 0.065,0.28156 0.1808,0.51361 0.3454,0.69579 0.1729,0.1822 0.4116,0.27315 0.7162,0.27315 0.3128,0 0.5477,-0.091 0.7042,-0.27315 0.1645,-0.18218 0.2756,-0.41423 0.3332,-0.69579 0.065,-0.28986 0.099,-0.58799 0.099,-0.89441 v -4.35999 c 0,-0.32298 -0.029,-0.62535 -0.086,-0.90691 -0.057,-0.28986 -0.1692,-0.52189 -0.3339,-0.69581 -0.1563,-0.1739 -0.3951,-0.26062 -0.7161,-0.26062 z m 6.5802,0 c -0.3211,0 -0.5641,0.0867 -0.7286,0.26062 -0.1647,0.17392 -0.2758,0.40595 -0.3334,0.69581 -0.057,0.28156 -0.086,0.58393 -0.086,0.90691 v 4.35999 c 0,0.30642 0.029,0.60455 0.086,0.89441 0.065,0.28156 0.1811,0.51361 0.3458,0.69579 0.1728,0.1822 0.4116,0.27315 0.7162,0.27315 0.3127,0 0.5472,-0.091 0.7036,-0.27315 0.1647,-0.18218 0.2762,-0.41423 0.3338,-0.69579 0.065,-0.28986 0.099,-0.58799 0.099,-0.89441 v -4.35999 c 0,-0.32298 -0.029,-0.62535 -0.087,-0.90691 -0.057,-0.28986 -0.1688,-0.52189 -0.3334,-0.69581 -0.1564,-0.1739 -0.3951,-0.26062 -0.7161,-0.26062 z"
+       inkscape:export-filename="../../modulos/Addon-Management/assets/buttons/controls/icon/dice_100_b.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+  </g>
+</svg>

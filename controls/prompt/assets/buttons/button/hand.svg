@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="96"
+   height="96"
+   viewBox="0 0 25.399999 25.399999"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="canvas_sheet.svg"
+   inkscape:export-filename="Lyout_Sheet.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#d1d1d1"
+     bordercolor="#000000"
+     borderopacity="0.01960784"
+     inkscape:showpageshadow="false"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showborder="false"
+     borderlayer="false"
+     inkscape:antialias-rendering="false"
+     inkscape:clip-to-page="false"
+     showguides="true"
+     inkscape:lockguides="false"
+     inkscape:zoom="0.62974684"
+     inkscape:cx="13444.291"
+     inkscape:cy="4217.5678"
+     inkscape:window-width="1920"
+     inkscape:window-height="1007"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:export-bgcolor="#23232300">
+    <sodipodi:guide
+       position="-535.8882,316.13966"
+       orientation="0,-1"
+       id="guide2"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-1039.6548,34.623025"
+       orientation="1,0"
+       id="guide3"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-535.8882,316.13969"
+       orientation="1,0"
+       id="guide5"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-960.0907,364.62461"
+       orientation="1,0"
+       id="guide39"
+       inkscape:locked="false" />
+    <inkscape:grid
+       id="grid181"
+       units="px"
+       originx="-3659.7815"
+       originy="-1123.6449"
+       spacingx="0.26458332"
+       spacingy="0.26458332"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+    <sodipodi:guide
+       position="-1105.1876,1092.6657"
+       orientation="0,-1"
+       id="guide210"
+       inkscape:locked="false" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="25.4"
+       height="25.4"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="bg"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-3659.7815,-1123.6449)">
+    <path
+       id="path527"
+       style="fill:#808080;fill-opacity:1;stroke-width:0.529167"
+       inkscape:label="Locker"
+       d="m 3662.8299,1123.6449 c -1.6884,0 -3.0484,1.3594 -3.0484,3.0479 v 19.3043 c 0,1.6885 1.36,3.0478 3.0484,3.0478 h 19.3037 c 1.6884,0 3.0479,-1.3593 3.0479,-3.0478 v -19.3043 c 0,-1.6885 -1.3595,-3.0479 -3.0479,-3.0479 z m 9.8335,4.3481 h 5e-4 c 0.6159,10e-5 1.2325,0.6991 1.2325,2.0991 0,1.4167 0.06,2.8424 -0.05,4.255 h 0.4516 v -3.6457 c 0,-2.7009 2.4629,-2.7033 2.4629,0 v 3.6457 c 0.1098,0 0.2248,0 0.3333,0.013 v -2.3813 c 0,-2.9222 2.3015,-2.9175 2.4645,0 0.2874,5.195 1.7004,12.4804 -2.7203,12.7181 h -5.5288 c -2.9777,0 -7.6436,-7.0443 -6.01,-7.9318 1.4534,-0.7892 2.5238,1.6659 3.2918,2.759 v -8.1132 c 0,-2.7766 2.4624,-2.7744 2.4624,0 v 2.9492 c 0.1448,-0.013 0.2907,-0.023 0.4309,-0.013 -0.139,-1.4115 -2e-4,-2.8393 -0.052,-4.255 0,-1.3984 0.6152,-2.0986 1.231,-2.0991 z" />
+  </g>
+</svg>

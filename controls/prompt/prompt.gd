@@ -118,13 +118,13 @@ func _ready() -> void:
 	
 
 var dt : String = ""
-var d4: String = "[img=32 %s]res://assets/buttons/controls/icon/dice_4_b.svg[/img]"
-var d6: String = "[img=32 %s]res://assets/buttons/controls/icon/dice_6_b.svg[/img]"
-var d8: String = "[img=32 %s]res://assets/buttons/controls/icon/dice_8_b.svg[/img]"
-var d10: String = "[img=32 %s]res://assets/buttons/controls/icon/dice_10_b.svg[/img]"
-var d12: String = "[img=32 %s]res://assets/buttons/controls/icon/dice_12_b.svg[/img]"
-var d20: String = "[img=32 %s]res://assets/buttons/controls/icon/dice_20_b.svg[/img]"
-var d100: String = "[img=32 %s]res://assets/buttons/controls/icon/dice_100_b.svg[/img]"
+var d4: String = "[img=32 %s]uid://2d5pyt7fftt1[/img]"
+var d6: String = "[img=32 %s]uid://dcvs2fux06sjd[/img]"
+var d8: String = "[img=32 %s]uid://c8lfx2y0mscba[/img]"
+var d10: String = "[img=32 %s]uid://d4ggp038nskqb[/img]"
+var d12: String = "[img=32 %s]uid://c5kasnha146fp[/img]"
+var d20: String = "[img=32 %s]uid://xrqymmaskjdr[/img]"
+var d100: String = "[img=32 %s]uid://q3tgqcer23wg[/img]"
 
 func _assembly_content(dices: Dictionary, advantages: Dictionary):
 	content.clear()

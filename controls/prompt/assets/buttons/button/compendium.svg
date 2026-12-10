@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="96"
+   height="96"
+   viewBox="0 0 25.399999 25.399999"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="canvas_sheet.svg"
+   inkscape:export-filename="Lyout_Sheet.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#d1d1d1"
+     bordercolor="#000000"
+     borderopacity="0.01960784"
+     inkscape:showpageshadow="false"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="false"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     showborder="false"
+     borderlayer="false"
+     inkscape:antialias-rendering="false"
+     inkscape:clip-to-page="false"
+     showguides="true"
+     inkscape:lockguides="false"
+     inkscape:zoom="8"
+     inkscape:cx="14177.937"
+     inkscape:cy="3760.625"
+     inkscape:window-width="1920"
+     inkscape:window-height="1007"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:export-bgcolor="#23232300">
+    <sodipodi:guide
+       position="-271.54616,103.33613"
+       orientation="0,-1"
+       id="guide2"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-775.31276,-178.18051"
+       orientation="1,0"
+       id="guide3"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-271.54616,103.33616"
+       orientation="1,0"
+       id="guide5"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-775.31276,-178.18051"
+       orientation="0,-1"
+       id="guide6"
+       inkscape:locked="false" />
+    <sodipodi:guide
+       position="-695.74866,151.82108"
+       orientation="1,0"
+       id="guide39"
+       inkscape:locked="false" />
+    <inkscape:grid
+       id="grid181"
+       units="px"
+       originx="-3395.4395"
+       originy="-910.84137"
+       spacingx="0.26458332"
+       spacingy="0.26458332"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="false" />
+    <sodipodi:guide
+       position="-840.84556,879.86221"
+       orientation="0,-1"
+       id="guide210"
+       inkscape:locked="false" />
+    <inkscape:page
+       x="0"
+       y="0"
+       width="25.4"
+       height="25.4"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="bg"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-3395.4395,-910.84137)">
+    <path
+       id="path113"
+       style="fill:#808080;fill-opacity:1;stroke-width:0.529167"
+       d="m 3398.4774,910.84132 c -1.6828,0 -3.0381,1.34479 -3.0381,3.01534 v 19.36932 c 0,1.67054 1.3553,3.01534 3.0381,3.01534 h 19.3233 c 1.6833,0 3.0386,-1.3448 3.0386,-3.01534 v -19.36932 c 0,-1.67055 -1.3553,-3.01534 -3.0386,-3.01534 z m 7.6002,3.46957 h 4.1234 c 3.0594,0 5.5233,1.77084 5.5233,3.96979 v 0.18421 h -1.1224 c -0.5974,-1.67244 -2.1621,-2.86914 -4.0177,-2.9068 v 2.21589 h 0.824 c 0.3856,0 0.7455,0.2542 1.0435,0.69091 h -5.7167 c -0.5969,-1.67244 -2.1621,-2.86914 -4.0182,-2.9068 v 2.21589 h 0.824 c 0.3856,0 0.7455,0.2542 1.0435,0.69091 h -4.0295 v -0.18421 c 0,-2.19895 2.4629,-3.96979 5.5228,-3.96979 z m -0.6666,6.56318 c 0,5.08607 0,5.08607 -2.6953,5.08607 v 2.29858 c 4.2561,0 4.2561,0 4.2766,-7.3847 h 6.2342 c 0.048,0.32704 0.056,0.63944 0.056,0.9928 0,2.26749 -0.8354,4.09332 -1.8722,4.09332 h -0.824 v 2.29858 c 2.3773,-0.0486 4.2771,-1.99949 4.2771,-4.41527 v -0.48522 -2.48421 h 0.8754 l -0.01,6.70977 c 0,2.87382 -2.4634,5.18725 -5.5233,5.18725 h -4.1234 c -3.0595,0 -5.5228,-2.31343 -5.5228,-5.18725 v -6.70977 c 1.0985,0 4.179,5e-5 4.8572,5e-5 z"
+       sodipodi:nodetypes="ssssssssssssccccsccccsccsscccccssccscccssscccc"
+       inkscape:export-filename="buttons/compendium.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+  </g>
+</svg>
